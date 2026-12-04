@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#081728" />
+  <meta name="theme-color" content="#071522" />
   <meta name="description" content="Estudo executivo de viabilidade comercial: aquisição de clientes brasileiros para imigração permanente aos Estados Unidos." />
-  <title>Brasil → Estados Unidos | Estudo de viabilidade</title>
+  <title>Brasil → EUA | A oportunidade em números</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="landing.css" />
 </head>
 <body>
-  <div class="progress" id="progress"></div>
-  <header class="topbar">
-    <a class="brand" href="#inicio" aria-label="Voltar ao início"><span class="brandmark">L<span>G</span></span><span>LET'S GROW <small>INTELLIGENCE / 2026</small></span></a>
-    <nav class="desktop-nav" id="top-nav"></nav>
-    <div class="top-actions"><button id="lang" class="lang" type="button" aria-label="Switch language">EN</button><button id="fullscreen" class="icon-btn" type="button" title="Tela cheia" aria-label="Tela cheia">⛶</button><button id="menuBtn" class="icon-btn mobile-menu" type="button" aria-label="Abrir menu">☰</button></div>
+  <div class="scroll-meter" id="scroll-meter"></div>
+  <header class="nav" id="nav">
+    <a href="#top" class="wordmark" aria-label="Let's Grow — início"><span class="wordmark-icon">LG<span class="wordmark-dot"></span></span><span>LET'S GROW<small>MARKET INTELLIGENCE</small></span></a>
+    <nav id="desktop-links" class="nav-links" aria-label="Navegação principal"></nav>
+    <div class="nav-actions"><button type="button" id="lang" class="lang-switch" aria-label="Switch language">EN</button><a href="#simulador" class="nav-cta" id="nav-cta">Explorar o modelo</a><button type="button" id="menu" class="menu-toggle" aria-label="Abrir menu">☰</button></div>
   </header>
-  <aside id="mobileNav" class="mobile-nav" hidden></aside>
+  <div class="mobile-links" id="mobile-links" hidden></div>
   <main id="app"></main>
   <footer id="footer"></footer>
-  <script src="app.js" defer></script>
+  <script src="landing.js" defer></script>
 </body>
 </html>

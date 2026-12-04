@@ -1,6 +1,6 @@
 # Estudo de viabilidade | Brasil → Estados Unidos
 
-Apresentação web estática e bilíngue para discussão executiva da operação Felipe / Onal Gallant / Let's Grow. O site usa HTML, CSS e JavaScript sem dependência de API paga. Publicação na Vercel: diretório raiz deste projeto, sem etapa de build.
+Landing page executiva e bilíngue para discussão da operação Felipe / Onal Gallant / Let's Grow. O site usa HTML, CSS e JavaScript sem dependência de API paga. Publicação na Vercel: diretório raiz deste projeto, sem etapa de build.
 
 ## Executar
 
@@ -12,7 +12,7 @@ Abra `http://localhost:8000`. A troca de idioma é feita no botão PT/EN. A impr
 
 ## Modelo
 
-`app.js` contém os textos e a função `calculate()`. Os quatro cenários são hipóteses. Receita bruta de Felipe = contratos esperados × honorários em USD × câmbio × participação. O caixa simulado deduz a alíquota de tributos informada pelo usuário, inicialmente zero por falta de parâmetro confirmado. Custo total = mídia + agência + outros custos. O gráfico acumula recebimentos após os atrasos de fechamento e cobrança informados. As taxas são médias probabilísticas, portanto o número esperado de contratos pode ser fracionário.
+`landing.js` contém os textos bilíngues e a função `calc()`. Os quatro cenários são hipóteses. Receita bruta de Felipe = contratos esperados × honorários em USD × câmbio × participação. O caixa simulado deduz a alíquota de tributos informada pelo usuário, inicialmente zero por falta de parâmetro confirmado. Custo total = mídia + agência + outros custos. O gráfico acumula recebimentos após os atrasos de fechamento e cobrança informados. As taxas são médias probabilísticas, portanto o número esperado de contratos pode ser fracionário.
 
 ## Fontes e limitações
 
