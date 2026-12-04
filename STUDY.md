@@ -40,7 +40,7 @@ Dias 1–30: escopo e revisão jurídica, termos econômicos, página, CRM, rast
 
 Felipe relatou honorários de cerca de US$ 10 mil por processo, mas sua participação é desconhecida e depende de validação jurídica. A agência apresentou R$ 2.500 mensais por seis meses e uma condição promocional que precisa ser formalizada. Mídia é custo adicional. O simulador permite ajustar honorários, câmbio, participação, mídia, CPC e conversões. Seus valores padrão são hipóteses, não estimativas de mercado.
 
-Ponto de equilíbrio mensal, em regime: teto do quociente `(mídia + agência + custos) / (honorários × câmbio × participação)`. Fluxo de caixa requer atraso entre captação, contrato e recebimento. Não há cálculo de tributos porque jurisdição, estrutura e base tributável não foram fornecidas.
+Ponto de equilíbrio mensal, em regime: teto do quociente `(mídia + agência + custos) / (honorários × câmbio × participação × (1 − alíquota hipotética))`. Fluxo de caixa requer atraso entre captação, contrato e recebimento. A alíquota inicia em zero porque jurisdição, estrutura e base tributável não foram fornecidas; pode ser alterada no simulador. O resultado não substitui apuração tributária.
 
 ## Condições jurídicas e de dados
 

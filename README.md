@@ -12,7 +12,7 @@ Abra `http://localhost:8000`. A troca de idioma é feita no botão PT/EN. A impr
 
 ## Modelo
 
-`app.js` contém os textos e a função `calculate()`. Os quatro cenários são hipóteses. Receita de Felipe = contratos esperados × honorários em USD × câmbio × participação. Custo total = mídia + agência + outros custos. O gráfico acumula recebimentos após os atrasos de fechamento e cobrança informados; não considera tributos por falta de parâmetros confirmados. As taxas são médias probabilísticas, portanto o número esperado de contratos pode ser fracionário.
+`app.js` contém os textos e a função `calculate()`. Os quatro cenários são hipóteses. Receita bruta de Felipe = contratos esperados × honorários em USD × câmbio × participação. O caixa simulado deduz a alíquota de tributos informada pelo usuário, inicialmente zero por falta de parâmetro confirmado. Custo total = mídia + agência + outros custos. O gráfico acumula recebimentos após os atrasos de fechamento e cobrança informados. As taxas são médias probabilísticas, portanto o número esperado de contratos pode ser fracionário.
 
 ## Fontes e limitações
 
