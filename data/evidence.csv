@@ -1,0 +1,9 @@
+metric,period,value,unit,scope,source_url,classification,limitation
+Brazil-born new LPRs,FY2021,18350,people,United States,https://ohss.dhs.gov/sites/default/files/2024-09/2024_0906_plcy_lawful_permanent_residents_fy2023.pdf,verified,"Rounded to nearest ten; not market size"
+Brazil-born new LPRs,FY2022,24170,people,United States,https://ohss.dhs.gov/sites/default/files/2024-09/2024_0906_plcy_lawful_permanent_residents_fy2023.pdf,verified,"Rounded to nearest ten; not market size"
+Brazil-born new LPRs,FY2023,28880,people,United States,https://ohss.dhs.gov/sites/default/files/2024-09/2024_0906_plcy_lawful_permanent_residents_fy2023.pdf,verified,"Rounded to nearest ten; not market size"
+EB-2 NIW petition receipts,FY2018,8320,petitions,all nationalities,https://www.uscis.gov/sites/default/files/document/reports/stem_related_petition_trends_eb2_and_o1a_categories_factsheet_fy23.pdf,verified,"Not Brazil-specific; not approvals or clients"
+EB-2 NIW petition receipts,FY2023,39810,petitions,all nationalities,https://www.uscis.gov/sites/default/files/document/reports/stem_related_petition_trends_eb2_and_o1a_categories_factsheet_fy23.pdf,verified,"Not Brazil-specific; not approvals or clients"
+Immigrant visas issued to Brazil-born,FY2024,5806,visas,consular issuance,https://travel.state.gov/content/dam/visas/Statistics/AnnualReports/FY2024AnnualReport/Table%20III.pdf,verified,"Different metric from new LPRs including status adjustments"
+Legal fee per matter,meeting,10000,USD,reported by Felipe,,client-provided,"Approximate; not Felipe revenue"
+Agency monthly fee,meeting,2500,BRL,reported in sales call,,client-provided,"Six-month standard proposal; confirm in writing"
